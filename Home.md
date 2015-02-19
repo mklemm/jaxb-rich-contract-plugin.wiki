@@ -3,5 +3,7 @@ Welcome to the jaxb2-rich-contract-plugin wiki!
 There is not much in here yet, but as the project grows and gets added more and more specialized functionality, the most basic concepts and intentions will be published here.
 
 # News
+* Version 1.5.2 has been released, for the first time to "The Central Repository". It now accepts command-line options to customize names of many generated source elements. In addition, handling of the infamous "CloneNotSupportedException" has been improved in the fluent-builder, copy, and clone plugins.
+Due to the hosting requirements on Central, the groupId of the maven artifacts had to change. It is now: com.klemm-scs.util.
 * Version 1.5.2 will allow you to customize names of some generated items in order to resolve naming conflicts. In addition, it will be the first version to be deployed to "The Central Repository".
 * Version 1.5.1 has just been released. Besides a new "meta" plugin, there are a number of bug fixes and improvements!
